@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "releaseNotes": "First public release of MA Browser. Self-contained Windows x64 package.",
+  "downloadUrl": "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.0/MA-Browser-v1.0.0-win-x64.zip",
+  "sha256": "614baaeb4719fd8568ebcb14665d2cf1539e01de47482b5ed977a4d15b800a02"
+}
