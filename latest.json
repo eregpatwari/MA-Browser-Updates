@@ -1,6 +1,6 @@
-{
-  "version": "1.0.1",
-  "releaseNotes": "MA Browser v1.0.1 - GitHub Cloud Online Update System with SHA256 verification, staged installation and backup rollback.",
-  "downloadUrl": "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.1/MA-Browser-v1.0.1-win-x64.zip",
-  "sha256": "AE7519CF06E6FBC04F85CCABA55C7DDC6C11ED9A3A1E659D42BD9AF7895D6984"
+﻿{
+    "version":  "1.0.1",
+    "releaseNotes":  "MA Browser v1.0.1. Automatic online update with SHA256 verification, backup and installation.",
+    "downloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.1/MA-Browser-v1.0.1-win-x64.zip",
+    "sha256":  "16bb608f85cfded65e986f2250db7c956359d0ac055b0c3a6f1c5b3d8284f3ad"
 }
