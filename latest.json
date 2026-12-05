@@ -1,6 +1,6 @@
 {
-    "Version":  "1.0.5",
-    "ReleaseNotes":  "MA Browser v1.0.5 - Added About MA Browser in menu and fixed Settings layout.",
-    "DownloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.5/MA-Browser-1.0.5.zip",
-    "Sha256":  "cd3dc6ec781e0f5f0a88acf56867befce2a5c23e6f6df47b2b1bc4331eb36f88"
+    "Version":  "1.0.6",
+    "ReleaseNotes":  "MA Browser v1.0.6 - Added About MA Browser in menu and fixed Settings layout.",
+    "DownloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.6/MA-Browser-1.0.6.zip",
+    "Sha256":  "557c73c6cebe82c32e0bf1679a7593e4ccb73e657f83b598cfdf5d00cf2aae56"
 }
