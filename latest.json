@@ -1,12 +1,6 @@
 {
-    "updateType":  "DeltaPatch",
+    "notes":  "MA Browser v1.2.0 update: new MA Internet Browser logo/icon, horizontal scrollbar fix, and Incognito mode (Ctrl+Shift+N).",
+    "url":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.2.0/MA-Browser-1.2.0.zip",
     "version":  "1.2.0",
-    "sizeKB":  804.1,
-    "packageFile":  "C:\\MABrowser\\UpdateRelease\\MABrowser_Patch_v1.2.0.zip",
-    "releaseDate":  "2026-12-05 23:56",
-    "changes":  [
-                    "Updated MA Internet Browser startup/window logo (ma_browser_logo.png \u0026 .ico)",
-                    "Fixed horizontal scrollbar during window resize",
-                    "Added Incognito Window shortcut (Ctrl+Shift+N)"
-                ]
+    "sha256":  "fbe4abc7963ce19aa4a099b82f4c1ca2a2ed1c1675c903179a80cdbba8f1c42e"
 }
