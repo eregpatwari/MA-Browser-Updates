@@ -1,1 +1,6 @@
-{"version":"1.0.2","releaseNotes":"MA Browser v1.0.2. Website favicon and title on tabs, startup improvements and stability updates.","downloadUrl":"https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.2/MA-Browser-v1.0.2-win-x64.zip","sha256":"F5D924A89E5E555AFAA6F9B70A259349568F5080B951260AF10B4053ADEA2D27"}
+{
+  "Version": "1.0.3",
+  "ReleaseNotes": "MA Browser v1.0.3 - Custom logo, MA Browser branding & safe update.",
+  "DownloadUrl": "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.3/MA-Browser-1.0.3.zip",
+  "Sha256": "55530def357d1653d8d5715d580595a7f8abd0e236d54e0e2aeeab1044117853"
+}
