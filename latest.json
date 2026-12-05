@@ -1,6 +1,6 @@
 {
-    "Version":  "1.0.4",
-    "ReleaseNotes":  "MA Browser v1.0.4 - Live update test \u0026 safe data preservation.",
-    "DownloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.4/MA-Browser-1.0.4.zip",
-    "Sha256":  "5d33df31a928bbd0839d3673024dfaffd1c089364ee054d4c1c916466e95fc3b"
+    "Version":  "1.0.5",
+    "ReleaseNotes":  "MA Browser v1.0.5 - Added About MA Browser in menu and fixed Settings layout.",
+    "DownloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.5/MA-Browser-1.0.5.zip",
+    "Sha256":  "ee46bbcbbdfb005c2362928ab1c1e42d98134984c5c12081f77dc86f7833e91c"
 }
