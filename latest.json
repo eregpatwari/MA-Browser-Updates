@@ -1,6 +1,6 @@
 {
-    "notes":  "MA Browser v1.2.0 update: new MA Internet Browser logo/icon, horizontal scrollbar fix, and Incognito mode (Ctrl+Shift+N).",
-    "url":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.2.0/MA-Browser-1.2.0.zip",
-    "version":  "1.2.0",
-    "sha256":  "fbe4abc7963ce19aa4a099b82f4c1ca2a2ed1c1675c903179a80cdbba8f1c42e"
+    "Version":  "1.2.0",
+    "ReleaseNotes":  "MA Browser v1.2.0: New MA Internet Browser emblem \u0026 icon, horizontal scrollbar fix on resize, and Incognito mode (Ctrl+Shift+N).",
+    "DownloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.2.0/MA-Browser-1.2.0.zip",
+    "Sha256":  "82dad29c2ec5a7a99f801b5bdadd8ebea9fe08f0475063b50380520d88afd49f"
 }
