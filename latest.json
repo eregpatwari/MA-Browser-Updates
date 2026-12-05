@@ -1,6 +1,6 @@
 {
-  "Version": "1.0.3",
-  "ReleaseNotes": "MA Browser v1.0.3 - Custom logo, MA Browser branding & safe update.",
-  "DownloadUrl": "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.3/MA-Browser-1.0.3.zip",
-  "Sha256": "55530def357d1653d8d5715d580595a7f8abd0e236d54e0e2aeeab1044117853"
+    "Version":  "1.0.4",
+    "ReleaseNotes":  "MA Browser v1.0.4 - Live update test \u0026 safe data preservation.",
+    "DownloadUrl":  "https://github.com/eregpatwari/MA-Browser-Updates/releases/download/v1.0.4/MA-Browser-1.0.4.zip",
+    "Sha256":  "5d33df31a928bbd0839d3673024dfaffd1c089364ee054d4c1c916466e95fc3b"
 }
